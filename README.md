@@ -1,11 +1,10 @@
 # 👋 Hi, I'm Arijit Guchhait
 
-**Data Analyst • Data Scientist | Python • SQL • Machine Learning • R | MSc Data Science**
+**Data Scientist & Analyst | Python • SQL • Machine Learning • Statistics • R | MSc Data Science**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guchhaitarijit/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aguchhait-stack)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ari.guchhait@gmail.com)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://olist-supply-chain-analytics.streamlit.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/aguchhait09/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=aguchhait-stack&color=blueviolet) 
@@ -13,42 +12,43 @@
 ---
 
 ### 📊 LeetCode Progress
-
 <img src="https://leetcard.jacoblin.cool/aguchhait09?theme=dark&width=400" width="400" />
 
 ---
 
 ### 🎓 About Me
 
-Data Analyst with **5+ years of industry experience**, currently completing an **MSc in Data Science** at the University of Leicester.
+Data Scientist & Analyst with **5+ years of experience** in sales analytics, dashboarding, and data reconciliation. Skilled in SQL for analysis, Python for data validation and automation, and Tableau for actionable visualizations. Currently completing my **MSc in Data Science** at the University of Leicester, with experience in EDA, machine learning, NLP, time-series forecasting, and customer analytics.
 
-Experienced in **Python, SQL, machine learning, NLP, statistical analysis and data visualisation**, applying data-driven approaches to business performance, customer analytics, logistics and e-commerce.
-
-🔍 **Open to:** Data Analyst / Data Scientist roles from **February 2027** across the **UK, Germany and the wider EU**
+- 🔍 **Available from:** June 2027 (upon MSc graduation)
+- 🎓 **Eligible for:** UK Graduate Route; **no sponsorship required**
 
 ---
 
 ### 🛠️ Technical Stack
 
-**Programming & Data**
-- Python: Pandas • NumPy • SciPy
-- SQL: PostgreSQL • Snowflake • SQLite
-- R: Tidyverse • ggplot2 • fda
-- Excel: Pivot Tables • XLOOKUP • Power Query
+| Category | Tools & Skills |
+| :--- | :--- |
+| **ML & Modeling** | Scikit-learn • XGBoost • Random Forest • K-Means • Time-Series • RFM & Cohort Analysis |
+| **Data Science & Statistics** | Python (Pandas, NumPy, SciPy) • R (Tidyverse, fda) • Excel • EDA • Hypothesis Testing • A/B Testing • Chi-Square • NLP (TF-IDF, SHAP) |
+| **SQL & Engineering** | PostgreSQL • Snowflake • ETL Pipelines • Window Functions • Data Validation |
+| **AI & MLOps** | RAG • ChromaDB • Gemini • Docker • GitHub Actions • Pytest • Streamlit |
 
-**Data Science & Machine Learning**
-- EDA • Feature Engineering • Statistical Analysis • Hypothesis Testing • A/B Testing
-- Scikit-learn • XGBoost • Random Forest • K-Means
-- Classification • Regression • Time-Series Analysis • RFM • Cohort Analysis
-- NLP • TF-IDF • Sentiment Analysis • SHAP
+---
 
-**Data Engineering & AI**
-- ETL/ELT Pipelines • Data Validation • Data Quality
-- RAG • Embeddings • Sentence-Transformers • ChromaDB • Gemini
-- Pytest • Docker • GitHub Actions • Logging
+### 💼 Work Experience
 
-**Visualisation**
-- Tableau • Power BI • Streamlit • Matplotlib • Seaborn
+**J&J MedTech (via HCL America), Boston, USA** | Data Analyst | May 2022 – Mar 2025
+- Led analysis of sales and brand performance across multiple markets using KPIs (YoY growth, CAGR) to identify underperforming products and support discontinuation decisions.
+- Owned large-scale data integration and cleaning in Excel, joining multiple tables across ERP exports and executing new SKU mapping across **450,000+ SKU records**.
+- Streamlined data validation and banded analysis, reducing processing time from **3 days to under 2 hours** while ensuring reporting accuracy.
+
+**Intellectt Inc. (Client: Abbott), Atlanta, USA** | Manufacturing Technician | Feb 2021 – May 2022
+- Analyzed production shortages and material flow bottlenecks to support operational decision-making.
+- Conducted time studies and investigated NCMR (Non-Conformance Material Report) documentation to ensure ISO 9001:2008 and QMS compliance.
+
+**Levram Lifesciences, India** | Industrial Engineer | Dec 2016 – Jan 2018
+- Built an Excel-based optimisation model to support inventory planning and forecasting.
 
 ---
 
@@ -56,125 +56,46 @@ Experienced in **Python, SQL, machine learning, NLP, statistical analysis and da
 
 | Degree | Institution | Year |
 |---|---|---|
-| **MSc Data Science** | University of Leicester, UK | Jan 2026 – Jan 2027 |
+| **MSc Data Science** | University of Leicester, UK | Jan 2026 – Expected Jun 2027 |
 | **MS Industrial Engineering** | University of South Florida, USA | Jan 2019 – Jun 2020 |
-
----
-
-### 💼 Work Experience
-
-**J&J MedTech, Boston, USA** | Data Analyst | May 2022 – Mar 2025
-
-- Led analysis of sales and brand performance across multiple markets, using KPIs including YoY growth, CAGR and sales trends to identify underperforming products and support portfolio and discontinuation decisions
-- Coordinated with offshore Data Engineers and Tableau developers to prepare analytical datasets and deliver Tableau dashboards with 25+ calculated fields for KPI and performance analysis
-- Developed reusable Python ETL functions for extracting, cleaning and transforming fragmented flat-file datasets, with Pytest-based validation to ensure data quality and reliability, significantly reducing data reconciliation and recurring processing effort
-
-**Abbott, Atlanta, USA** | Data Analyst | Feb 2021 – May 2022
-
-- Built and transformed quality datasets with SQL and Python, developing Snowflake views and Python scripts and implementing Dynamic Tables in the Gold layer to deliver refreshed, business-ready data for quality analysis and reporting
-- Developed Tableau dashboards with calculated fields and filters to track quality KPIs, identify potential issues and provide actionable insights for stakeholders
-
-**Levram Lifesciences, India** | Industrial Engineer | Dec 2016 – Jan 2018
-
-- Analysed production rates using Excel pivot tables and lookups to generate monthly performance insights.
-- Maintained inventory and lead-time data to support EOQ planning and reduce stockout breaches.
+| **B.Tech in Production Engineering** | Maulana Abul Kalam Azad University of Technology, India | 2012 – 2016 |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### **[Olist E-Commerce Analytics](https://github.com/aguchhait-stack/olist-supply-chain-analytics)**
+**1. [Olist E-Commerce Analytics](https://github.com/aguchhait-stack/olist-supply-chain-analytics)**  
+*Python • SQL • NLP • RAG • Streamlit*  
+- Built a TF-IDF + Logistic Regression classifier hitting **76% accuracy** (beat XLM-RoBERTa).
+- Used **RFM K-Means segmentation** and chi-square testing (p < 0.001) to identify SLA drivers.
+- Deployed a **RAG business assistant** (Gemini, ChromaDB) with SHAP explainability.
 
-**Python | SQL | Scikit-learn | NLP | RAG | ChromaDB | SHAP | Streamlit**
+**2. [Seoul Bike Sharing Demand](https://github.com/aguchhait-stack/seoul-bike-demand-forecasting)**  
+*Python • Scikit-learn • XGBoost • Time-Series • Pytest • Streamlit*  
+- Built a 24-hour-ahead forecast, comparing Linear Regression, Random Forest, and XGBoost against a seasonal-naïve baseline.
+- Used **ACF analysis** to identify 24-hour seasonality and the **ADF test (p < 0.001)** to confirm stationarity. Created lag 24 and lag 168 features.
+- Prevented data leakage with chronological splits and `TimeSeriesSplit`. 
+- **Real Forecast** (past weather only) reduced RMSE by **19.9%** (Linear Regression). **Perfect Weather** (same-hour weather) reduced RMSE by **45.9%** (tuned XGBoost). Added permutation importance and a Streamlit app.
 
-- End-to-end data science platform analysing **100K+ Brazilian e-commerce orders**.
-- Built a TF-IDF + Logistic Regression sentiment classifier achieving **76% accuracy**, compared with an XLM-RoBERTa baseline (~67%).
-- Developed **RFM customer segmentation** with four segments: Champions, At Risk, Promising and Lost.
-- Built a **RAG business assistant** using 50+ knowledge documents, Sentence-Transformers embeddings, ChromaDB and Gemini.
-- Added **SHAP explainability** and an interactive Streamlit dashboard with filters and dynamic KPIs.
-- Implemented modular Python architecture, data validation, **Pytest and GitHub Actions**.
-
-🔗 **[Live Demo →](https://olist-supply-chain-analytics.streamlit.app/)**
-
----
-
-#### **[NYC Taxi Fare Prediction](https://github.com/aguchhait-stack/nyc-taxi-fare-prediction)**
-
-**Python | XGBoost | Random Forest | Scikit-learn | Pandas**
-
-- Achieved **$3.55 test RMSE** using XGBoost and Random Forest.
-- Reduced the overfitting gap by **71%** through hyperparameter tuning.
-- Engineered Haversine distance and cyclic time features.
-- Used chronological train/test splitting to prevent temporal data leakage.
+**3. [NYC Taxi Fare Prediction](https://github.com/aguchhait-stack/nyc-taxi-fare-prediction)**  
+*Python • XGBoost • Feature Engineering*  
+- Achieved **$3.55 test RMSE** and reduced overfitting by **71%**.
+- Engineered Haversine distance and cyclic time features (67% of feature importance).
 
 ---
 
-#### **[Customer Segmentation — RFM, K-Means & Cohort Analysis](https://github.com/aguchhait-stack/Online_Retail_II)**
+<details>
+<summary><b>🛠️ More Projects</b></summary>
 
-**Python | K-Means | Logistic Regression | Pandas | Scikit-learn**
+- **[Customer Segmentation](https://github.com/aguchhait-stack/Online_Retail_II):** K-Means (k=4) on 1M+ transactions.
+- **[Stock Market Pipeline](https://github.com/aguchhait-stack/stock-market-pipeline):** Docker, GitHub Actions, Streamlit.
+- **[UK Road Safety](https://github.com/aguchhait-stack/UK_road_safety):** Random Forest (74% accuracy).
+- **[Breast Cancer Trend Analysis](https://github.com/aguchhait-stack/Breast-Cancer-Trend-Analysis-Australia):** Functional Data Analysis (fda).
+- **[A/B Test Analysis](https://github.com/aguchhait-stack/ad-ab-testing):** Chi-square testing (p=0.556).
 
-- Validated **K-Means (k=4)** using Elbow and Silhouette analysis on **1M+ transactions**.
-- Identified customer segments using recency, frequency and monetary value.
-- Built a Logistic Regression churn classifier achieving **83% recall**.
-- Used cohort analysis to identify customer retention patterns and opportunities.
-
----
-
-#### **[Stock Market Analysis Pipeline](https://github.com/aguchhait-stack/stock-forecast-pipeline)**
-
-**Python | yfinance | PostgreSQL | Docker | GitHub Actions | Streamlit**
-
-- Built an end-to-end time-series pipeline using Python and PostgreSQL.
-- Containerised the pipeline with Docker and automated daily updates through GitHub Actions.
-- Developed an interactive Streamlit dashboard for market and volatility analysis.
-- Reproduced Python feature engineering in SQL using window functions and CTEs.
-
----
-
-#### **[SQL & Python Interview Prep](https://github.com/aguchhait-stack/sql-python-interview-prep)**
-
-**Python | Pandas | SQL | Tableau | Jupyter**
-
-- Case study: **Airbnb Dublin — Demand-Supply Gap Analysis** to help the city manager boost hosts.
-- Analyzed guest search behavior and host acceptance patterns using Pandas EDA and Matplotlib.
-
----
-
-#### **[UK Road Safety Analysis](https://github.com/aguchhait-stack/UK_road_safety)**
-
-**R | Quarto | Random Forest | caret | Statistics | Data Visualisation**
-
-- Built a Random Forest classifier achieving **74% accuracy** for collision severity prediction.
-- Identified temporal patterns, including Friday activity and daily peaks between 15:00–17:00.
-- Found that 30 mph zones drive collision volume, while higher-speed zones contribute disproportionately to severity.
-- Performed statistical testing and fairness analysis to evaluate model and dataset behaviour.
-
----
-
-#### **[Breast Cancer Trend Analysis — Australia](https://github.com/aguchhait-stack/Breast-Cancer-Trend-Analysis-Australia-)**
-
-**R | fda | ggplot2 | Functional Data Analysis | Time-Series**
-
-- Analysed age-specific breast cancer mortality rates in Australian females from **1921–2001**.
-- Applied Functional Data Analysis using cubic B-spline basis systems.
-- Optimised smoothing parameters using Generalised Cross-Validation (GCV).
-- Used functional principal component analysis to investigate long-term mortality trends across age groups.
-
----
-
-#### **[A/B Test Analysis — SmartAD Campaign](https://github.com/aguchhait-stack/ad-ab-testing)**
-
-**Python | Pandas | SciPy | Matplotlib**
-
-- Performed **Sample Ratio Mismatch (SRM)** checks to validate experiment randomisation.
-- Used a chi-square test of independence to analyse conversion rates.
-- Found no statistically significant difference in conversion rate (**p = 0.556**).
-- Recommended re-running the experiment after identifying a randomisation/data-quality concern.
+</details>
 
 ---
 
 ### 🪂 Beyond the Data
-
 When I'm not working with data, you'll find me travelling or **skydiving from 15,000 feet**.
-
----
