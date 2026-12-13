@@ -36,7 +36,8 @@ Data Scientist & Analyst with **5+ years of experience** in sales analytics, das
 
 ---
 
-### 💼 Work Experience
+<details>
+<summary><b>💼 Work Experience & Education</b></summary>
 
 **J&J MedTech (via HCL America), Boston, USA** | Data Analyst | May 2022 – Mar 2025
 - Led analysis of sales and brand performance across multiple markets using KPIs (YoY growth, CAGR) to identify underperforming products and support discontinuation decisions.
@@ -50,32 +51,29 @@ Data Scientist & Analyst with **5+ years of experience** in sales analytics, das
 **Levram Lifesciences, India** | Industrial Engineer | Dec 2016 – Jan 2018
 - Built an Excel-based optimisation model to support inventory planning and forecasting.
 
----
+**Education:**
+- **MSc Data Science** | University of Leicester, UK (Jan 2026 – Expected Jun 2027)
+- **MS Industrial Engineering** | University of South Florida, USA (Jan 2019 – Jun 2020)
+- **B.Tech in Production Engineering** | Maulana Abul Kalam Azad University of Technology, India (2012 – 2016)
 
-### 🎓 Education
-
-| Degree | Institution | Year |
-|---|---|---|
-| **MSc Data Science** | University of Leicester, UK | Jan 2026 – Expected Jun 2027 |
-| **MS Industrial Engineering** | University of South Florida, USA | Jan 2019 – Jun 2020 |
-| **B.Tech in Production Engineering** | Maulana Abul Kalam Azad University of Technology, India | 2012 – 2016 |
+</details>
 
 ---
 
 ### 🚀 Featured Projects
 
-**1. [Olist E-Commerce Analytics](https://github.com/aguchhait-stack/olist-supply-chain-analytics)**  
-*Python • SQL • NLP • RAG • Streamlit*  
-- Built a TF-IDF + Logistic Regression classifier hitting **76% accuracy** (beat XLM-RoBERTa).
-- Used **RFM K-Means segmentation** and chi-square testing (p < 0.001) to identify SLA drivers.
-- Deployed a **RAG business assistant** (Gemini, ChromaDB) with SHAP explainability.
-
-**2. [Seoul Bike Sharing Demand](https://github.com/aguchhait-stack/seoul-bike-demand-forecasting)**  
+**1. [Seoul Bike Sharing Demand](https://github.com/aguchhait-stack/seoul-bike-demand-forecasting)**  
 *Python • Scikit-learn • XGBoost • Time-Series • Pytest • Streamlit*  
 - Built a 24-hour-ahead forecast, comparing Linear Regression, Random Forest, and XGBoost against a seasonal-naïve baseline.
 - Used **ACF analysis** to identify 24-hour seasonality and the **ADF test (p < 0.001)** to confirm stationarity. Created lag 24 and lag 168 features.
 - Prevented data leakage with chronological splits and `TimeSeriesSplit`. 
 - **Real Forecast** (past weather only) reduced RMSE by **19.9%** (Linear Regression). **Perfect Weather** (same-hour weather) reduced RMSE by **45.9%** (tuned XGBoost). Added permutation importance and a Streamlit app.
+
+**2. [Olist E-Commerce Analytics](https://github.com/aguchhait-stack/olist-supply-chain-analytics)**  
+*Python • SQL • NLP • RAG • Streamlit*  
+- Built a TF-IDF + Logistic Regression classifier hitting **76% accuracy** (beat XLM-RoBERTa).
+- Used **RFM K-Means segmentation** and chi-square testing (p < 0.001) to identify SLA drivers.
+- Deployed a **RAG business assistant** (Gemini, ChromaDB) with SHAP explainability.
 
 **3. [NYC Taxi Fare Prediction](https://github.com/aguchhait-stack/nyc-taxi-fare-prediction)**  
 *Python • XGBoost • Feature Engineering*  
